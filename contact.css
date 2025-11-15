@@ -1,0 +1,180 @@
+body{
+    margin: 0%;
+    padding: 0%;
+     background: #d11515;
+background: linear-gradient(90deg, rgba(209, 21, 21, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+/* header same like image*/
+.header{
+background: black;
+position: relative;
+/* scroll:fixed; */
+/* position: fixed top: fixed top: 0;;; */
+
+}
+/* logo */
+.logo{
+border: 2PX SOLID black;
+/* width: 10em; */
+/* height: 100px; */
+width: 100px;
+/* grid-row: 2;
+grid-column: 2; */
+}
+/* in image nothing is required for style  */
+.image{
+    width: 100%;
+}
+/* logo end */
+/* links start */
+.link-div{
+
+}
+/* navigation bar in which anchor tag are present */
+.nav{
+margin-top: 15px;
+}
+/* unorderd list */
+.link-ul{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: gold;
+cursor: pointer;
+}
+.form-nav{
+    position: relative;
+    left: 100px;
+}
+.input1{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border-radius: 10px 10px;
+}
+.button{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border-radius: 10PX 10PX;
+}
+.button:hover{
+background-color: goldenrod;
+color: black;
+}
+/* button */
+.cart{
+margin-right: 9px;
+cursor: pointer;
+}
+.a-links{
+    text-decoration: none;
+    color: goldenrod;
+}
+@media screen and (max-width:480px) {
+    .header{
+        width: 100%;
+    }
+    .form-nav{
+    position: relative;
+    left: 50px;
+}
+.image{
+    width: 100%;
+}
+.card{
+    width: 200px;
+    height: 300px;
+    display: inline-block;
+    
+    
+}
+}
+/* header end */
+/* h1 */
+.h1{
+     text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 0px 5px 6px gold;
+    text-decoration: underline;
+    /* margin-top: 20em; */
+}
+.section{
+    border-radius: 10px 10px;
+    backdrop-filter: blur(10px);
+    background-color: white;
+}
+.submit{
+    color: white;
+    background-color: black;
+    border-radius: 10px 10px;
+    margin-top: 5px;
+    
+}
+label{
+    color: white;
+}
+.input{
+    width: 300px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+border-radius: 10px 10px;
+}
+.submit:hover{
+    color: white;
+    background-color: goldenrod;
+
+    transition: 2s;
+    transform: scale(1.1) translate(-1px,0px);
+-webkit-transform: scale(1.1) translate(-1px,0px);
+-moz-transform: scale(1.1) translate(-1px,0px);
+    
+}
+/* footer */
+.footer{
+    margin-top: 4em;
+    color: white;
+    /* min-height: 2em;
+    max-height: 20em; */
+height: 8em;
+/* display: flex; */
+}
+.footer-h1{
+    /* text-align: center;
+    text-shadow:0px 5px 6px black ;
+    padding-top: 1em; */
+text-align: center;
+}
+.para{
+  display: flex;
+  justify-content: center;
+
+  
+}
+.font-awesome{
+      display: flex;
+      justify-content:flex-end ;
+      font-size: 20px;
+  
+}
+.github,.whatsapp,.linkedin,.instagram{
+align-items:end ;
+
+}
+/* card end */
+/* footer */
+.footer{
+    margin-top: 4em;
+    color: white;
+    /* min-height: 2em;
+    max-height: 20em; */
+height: 8em;
+/* display: flex; */
+}
+.footer-h1{
+    /* text-align: center;
+    text-shadow:0px 5px 6px black ;
+    padding-top: 1em; */
+text-align: center;
+}
+.para{
+  display: flex;
+  justify-content: center;
+
+  
+}
+
+
