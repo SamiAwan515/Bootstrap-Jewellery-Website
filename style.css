@@ -78,6 +78,7 @@ cursor: pointer;
 }
 .image{
     width: 100%;
+    padding: 5px 10px;
 }
 .main-section1{
     text-align: center;
@@ -118,11 +119,18 @@ cursor: pointer;
     background: #d11515;
 background: linear-gradient(90deg, rgba(209, 21, 21, 1) 0%, rgba(0, 0, 0, 1) 100%);
 }
+.card:hover{
+    transform: scale(1.1) ;
+-webkit-transform: scale(1.1) ;
+-moz-transform: scale(1.1) ;
+transition: 1s;
+}
 .card{
     margin: 50px auto;
 }
 .cards{
     height: 400px;
+        
 }
 .h2-artifical-set{
     text-align: center;

@@ -189,6 +189,13 @@ text-align: center;
 align-items:end ;
 
 }
+/* card hover */
+.card:hover{
+    transform: scale(1.1) ;
+-webkit-transform: scale(1.1) ;
+-moz-transform: scale(1.1) ;
+transition: 1s;
+}
 #btn{
     background-color: black;
     color: white;
